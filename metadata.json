@@ -1,0 +1,7 @@
+{
+  "name": "MoleWatch",
+  "description": "A sophisticated mole tracking and monitoring application designed for health-conscious individuals to track skin changes over time with AI-powered visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
