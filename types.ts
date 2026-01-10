@@ -1,4 +1,17 @@
 
+export interface MoleAnalysis {
+  asymmetry: { score: number; label: string };
+  border: { score: number; label: string };
+  color: { score: number; label: string };
+  diameter: { score: number; label: string };
+  explanation: string;
+}
+
+export interface HistoryPoint {
+  date: string;
+  changePercent: number;
+}
+
 export interface MoleRecord {
   id: string;
   name: string;
@@ -6,7 +19,9 @@ export interface MoleRecord {
   lastChecked: string;
   image: string;
   status: 'stable' | 'monitoring' | 'urgent';
-  changes: number; // percentage change
+  changes: number;
+  analysis?: MoleAnalysis;
+  history: HistoryPoint[];
 }
 
 export interface UserStats {
